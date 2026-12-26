@@ -74,10 +74,10 @@ Python and Streamlit.
 ![Detected Skills](detected_skills.png)
 
 ### 3. Resume Analysis
-![Resume Analysis](resume_analysis.png)
+![Resume Analysis](Resume_analysis.png)
 
 ### 4. Job Recommendations
-![Job Recommendations](job_recommendations.png)
+![Job Recommendations](job_recommendation.png)
 
 ### 5. PDF Report Download
 ![PDF Download](pdf_download.png)
