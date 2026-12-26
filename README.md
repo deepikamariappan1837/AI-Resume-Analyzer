@@ -68,16 +68,16 @@ Python and Streamlit.
 ## 📸 Project Screenshots
 
 ### 1. Homepage
-![Homepage](screenshots/homepage.png)
+![Homepage](homepage.png)
 
 ### 2. Detected Skills
-![Detected Skills](screenshots/detected_skills.png)
+![Detected Skills](detected_skills.png)
 
 ### 3. Resume Analysis
-![Resume Analysis](screenshots/resume_analysis.png)
+![Resume Analysis](resume_analysis.png)
 
 ### 4. Job Recommendations
-![Job Recommendations](screenshots/job_recommendation.png)
+![Job Recommendations](job_recommendations.png)
 
 ### 5. PDF Report Download
-![PDF Download](screenshots/pdf_download.png)
+![PDF Download](pdf_download.png)
