@@ -1,0 +1,19 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Private configuration
+.streamlit/secrets.toml
+.env
+
+# Personal resume and test files
+*.pdf
+
+# Generated reports
+reports/
