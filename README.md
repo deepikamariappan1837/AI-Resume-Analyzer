@@ -64,3 +64,20 @@ To simplify resume analysis and help candidates discover suitable job opportunit
 ## 👩‍💻 Developed Using
 
 Python and Streamlit.
+
+## 📸 Project Screenshots
+
+### 1. Homepage
+![Homepage](screenshots/homepage.png)
+
+### 2. Detected Skills
+![Detected Skills](screenshots/detected_skills.png)
+
+### 3. Resume Analysis
+![Resume Analysis](screenshots/resume_analysis.png)
+
+### 4. Job Recommendations
+![Job Recommendations](screenshots/job_recommendation.png)
+
+### 5. PDF Report Download
+![PDF Download](screenshots/pdf_download.png)
